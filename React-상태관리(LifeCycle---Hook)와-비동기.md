@@ -61,3 +61,6 @@ componentDidCatch(error, info) {
     console.log({ error, info });
 }
 ```
+
+# 참고 페이지
+- https://kosaf04pyh.tistory.com/43
