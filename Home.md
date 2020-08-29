@@ -1,1 +1,1 @@
-Welcome to the react-study wiki!
+- [React 상태관리(LifCycle / Hook)와 비동기](https://github.com/react-team-study/react-study/wiki/React-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC(LifeCycle---Hook)%EC%99%80-%EB%B9%84%EB%8F%99%EA%B8%B0)
